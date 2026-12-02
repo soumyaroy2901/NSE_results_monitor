@@ -1,9 +1,15 @@
 {
-  "initialized_date": "2026-12-01",
+  "initialized_date": "2026-12-02",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-01",
-    "sent": {},
-    "sent_symbols": []
+    "date": "2026-12-02",
+    "sent": {
+      "HEADSUP|106876937": "2026-12-02T20:40:15.066497+05:30",
+      "SUKHJITS|106876516": "2026-12-02T20:40:15.066497+05:30"
+    },
+    "sent_symbols": [
+      "HEADSUP",
+      "SUKHJITS"
+    ]
   }
 }
