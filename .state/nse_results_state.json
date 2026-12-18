@@ -1,13 +1,9 @@
 {
-  "initialized_date": "2026-12-18",
+  "initialized_date": "2026-12-19",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-18",
-    "sent": {
-      "VIVIANA|106891519": "2026-12-18T23:55:28.544433+05:30"
-    },
-    "sent_symbols": [
-      "VIVIANA"
-    ]
+    "date": "2026-12-19",
+    "sent": {},
+    "sent_symbols": []
   }
 }
