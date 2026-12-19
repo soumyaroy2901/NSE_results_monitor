@@ -1,13 +1,9 @@
 {
-  "initialized_date": "2026-12-19",
+  "initialized_date": "2026-12-20",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-19",
-    "sent": {
-      "NAGAFERT|106891856": "2026-12-19T18:07:38.362862+05:30"
-    },
-    "sent_symbols": [
-      "NAGAFERT"
-    ]
+    "date": "2026-12-20",
+    "sent": {},
+    "sent_symbols": []
   }
 }
