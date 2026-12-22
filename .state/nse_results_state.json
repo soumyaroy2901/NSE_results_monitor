@@ -1,13 +1,9 @@
 {
-  "initialized_date": "2026-12-22",
+  "initialized_date": "2026-12-23",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-22",
-    "sent": {
-      "TRAVELPLUS|106893224": "2026-12-22T01:00:13.556358+05:30"
-    },
-    "sent_symbols": [
-      "TRAVELPLUS"
-    ]
+    "date": "2026-12-23",
+    "sent": {},
+    "sent_symbols": []
   }
 }
