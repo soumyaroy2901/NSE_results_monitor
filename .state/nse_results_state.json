@@ -3,7 +3,13 @@
   "last_board_meeting_error": "",
   "sent_by_date": {
     "date": "2026-12-23",
-    "sent": {},
-    "sent_symbols": []
+    "sent": {
+      "INTEGRIS|106895883": "2026-12-23T20:19:36.885835+05:30",
+      "SWARA|106895153": "2026-12-23T20:19:35.177990+05:30"
+    },
+    "sent_symbols": [
+      "INTEGRIS",
+      "SWARA"
+    ]
   }
 }
