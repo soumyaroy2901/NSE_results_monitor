@@ -1,15 +1,9 @@
 {
-  "initialized_date": "2026-12-24",
+  "initialized_date": "2026-12-25",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-24",
-    "sent": {
-      "MATANGI|106897432": "2026-12-24T19:42:34.625267+05:30",
-      "SITINET|106897440": "2026-12-24T19:42:35.421237+05:30"
-    },
-    "sent_symbols": [
-      "MATANGI",
-      "SITINET"
-    ]
+    "date": "2026-12-25",
+    "sent": {},
+    "sent_symbols": []
   }
 }
