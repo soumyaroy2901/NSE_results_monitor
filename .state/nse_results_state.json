@@ -1,16 +1,9 @@
 {
-  "initialized_date": "2026-12-25",
+  "initialized_date": "2026-12-26",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-25",
-    "sent": {
-      "BFUTILITIE|106898297": "2026-12-25T16:26:18.043196+05:30",
-      "BFUTILITIE|106898299": "2026-12-25T16:26:17.045825+05:30",
-      "MEHTAHITEC|106898503": "2026-12-25T22:57:17.506815+05:30"
-    },
-    "sent_symbols": [
-      "BFUTILITIE",
-      "MEHTAHITEC"
-    ]
+    "date": "2026-12-26",
+    "sent": {},
+    "sent_symbols": []
   }
 }
