@@ -3,7 +3,12 @@
   "last_board_meeting_error": "",
   "sent_by_date": {
     "date": "2026-12-25",
-    "sent": {},
-    "sent_symbols": []
+    "sent": {
+      "BFUTILITIE|106898297": "2026-12-25T16:26:18.043196+05:30",
+      "BFUTILITIE|106898299": "2026-12-25T16:26:17.045825+05:30"
+    },
+    "sent_symbols": [
+      "BFUTILITIE"
+    ]
   }
 }
