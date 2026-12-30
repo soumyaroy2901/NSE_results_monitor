@@ -1,19 +1,9 @@
 {
-  "initialized_date": "2026-12-30",
+  "initialized_date": "2026-12-31",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-30",
-    "sent": {
-      "CONSOFINVT|106904563": "2026-12-30T20:31:03.359094+05:30",
-      "MILEGEARS|106903966": "2026-12-30T20:31:01.316176+05:30",
-      "MONOMARK|106903819": "2026-12-30T20:31:00.423563+05:30",
-      "UJINPHARMA|106904292": "2026-12-30T20:31:02.485094+05:30"
-    },
-    "sent_symbols": [
-      "CONSOFINVT",
-      "MILEGEARS",
-      "MONOMARK",
-      "UJINPHARMA"
-    ]
+    "date": "2026-12-31",
+    "sent": {},
+    "sent_symbols": []
   }
 }
