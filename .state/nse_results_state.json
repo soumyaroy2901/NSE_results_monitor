@@ -3,7 +3,13 @@
   "last_board_meeting_error": "",
   "sent_by_date": {
     "date": "2026-12-31",
-    "sent": {},
-    "sent_symbols": []
+    "sent": {
+      "SRGHFL|106906220": "2026-12-31T22:11:26.760377+05:30",
+      "TMCINDIA|106906100": "2026-12-31T22:11:23.509356+05:30"
+    },
+    "sent_symbols": [
+      "SRGHFL",
+      "TMCINDIA"
+    ]
   }
 }
