@@ -1,15 +1,9 @@
 {
-  "initialized_date": "2026-12-31",
+  "initialized_date": "2027-01-01",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2026-12-31",
-    "sent": {
-      "SRGHFL|106906220": "2026-12-31T22:11:26.760377+05:30",
-      "TMCINDIA|106906100": "2026-12-31T22:11:23.509356+05:30"
-    },
-    "sent_symbols": [
-      "SRGHFL",
-      "TMCINDIA"
-    ]
+    "date": "2027-01-01",
+    "sent": {},
+    "sent_symbols": []
   }
 }
