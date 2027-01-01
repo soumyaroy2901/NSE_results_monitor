@@ -2,12 +2,8 @@
   "initialized_date": "2027-01-01",
   "last_board_meeting_error": "",
   "sent_by_date": {
-    "date": "2027-01-01",
-    "sent": {
-      "HEGAM|106906923": "2027-01-01T15:45:16.724483+05:30"
-    },
-    "sent_symbols": [
-      "HEGAM"
-    ]
+    "date": "2027-01-02",
+    "sent": {},
+    "sent_symbols": []
   }
 }
